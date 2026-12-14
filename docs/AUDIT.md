@@ -27,7 +27,7 @@ First CI run: https://github.com/sumedh-197/BookNest/actions/runs/49264538339 â€
 - MySQL 8.0 schema and demo data imported successfully into a disposable database.
 - Circulation integration test passed (issue, return, FIFO, renewals, partial and full fine payments, stock reconciliation).
 - Public PHP pages responded successfully; no PHP fatal, parse or warning messages were detected by the test.
-- A subsequent CI run includes authenticated Admin and Student route checks.
+- Second CI run: https://github.com/sumedh-197/BookNest/actions/runs/49264821099 â€” successful. Both Admin and Student seeded development logins, 19 Admin page variants, seven Student pages, authorization redirects, and Admin-only search API passed. No PHP fatal, warning or parse errors detected.
 
 ## Not yet verified
 Apache .htaccess enforcement, concurrent-load simulation, and visual desktop/mobile rendering have not been tested. Use the XAMPP checklist on your actual machine.

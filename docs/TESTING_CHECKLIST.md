@@ -1,6 +1,6 @@
 # BookNest XAMPP Testing & Quality Assurance Checklist
 
-> **Honest Verification Notice:** The AI Studio and review environments do not include a PHP or MySQL runtime. PHP syntax, MySQL 8.0 imports, circulation integration tests and public HTTP pages passed in GitHub CI (run 49264538339). The remaining checklist is for your local environment. Run the checklist below on your local **XAMPP (PHP 8.2+ / MySQL)** environment to verify full runtime behavior.
+> **Honest Verification Notice:** The AI Studio and review environments do not include a PHP or MySQL runtime. PHP syntax, MySQL 8.0 imports, circulation integration tests and public HTTP pages passed in GitHub CI (run 49264538339). The second CI run (49264821099) also verified Admin and Student sign-in, protected page responses and cross-role access. The remaining checklist is for your local environment. Run the checklist below on your local **XAMPP (PHP 8.2+ / MySQL)** environment to verify full runtime behavior.
 
 ## 1. PHP Syntax & Environment Check (PowerShell CLI)
 Run inside `C:\xampp\htdocs\booknest` using XAMPP's PHP binary:
