@@ -82,4 +82,4 @@ See `docs/XAMPP_INSTALLATION.md` for full setup details and `docs/TESTING_CHECKL
 Repository: https://github.com/sumedh-197/BookNest. Clone or download the source; the repository contains the actual PHP application, not the AI Studio React preview. Keep `.env` and uploaded files out of Git.
 
 ## Verification status
-See `docs/AUDIT.md` and `docs/TESTING_CHECKLIST.md`. The code was reviewed and static checks were performed; PHP/MySQL runtime and full browser testing remain to be verified on XAMPP or CI.
+See `docs/AUDIT.md` and `docs/TESTING_CHECKLIST.md`. Static checks, PHP lint, actual MySQL 8.0 import, circulation smoke tests and public HTTP pages passed in [GitHub CI](https://github.com/sumedh-197/BookNest/actions/runs/49264538339). Actual XAMPP setup and visual desktop/mobile testing remain to be verified.

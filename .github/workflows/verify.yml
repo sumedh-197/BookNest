@@ -56,4 +56,5 @@ jobs:
             curl --fail --silent --show-error "http://127.0.0.1:8080/$page" > /tmp/booknest-smoke.html
             grep -qi 'BookNest' /tmp/booknest-smoke.html
           done
+          bash tests/http_smoke.sh
           if grep -E 'PHP (Fatal error|Parse error|Warning)' /tmp/booknest-php.log; then exit 1; fi
