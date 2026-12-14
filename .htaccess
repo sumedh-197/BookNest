@@ -1,0 +1,21 @@
+# BookNest Security & Apache Configuration (XAMPP / Shared Hosting)
+Options -Indexes
+
+# Block direct HTTP access to sensitive dotfiles, SQL scripts, and templates
+<FilesMatch "(^\.env|^\.git|\.sql$|\.md$|\.example\.php$|\.log$)">
+    Require all denied
+</FilesMatch>
+
+# Protect internal backend directories from direct execution
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(config|database|includes|services|layouts|docs|scripts|tests|\.git)/ - [F,L]
+</IfModule>
+
+# Security response headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>

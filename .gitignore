@@ -1,0 +1,16 @@
+# Environment & local credentials
+.env
+config/database.local.php
+
+# Uploaded user files (keep directory placeholder)
+uploads/covers/*
+!uploads/covers/.gitkeep
+uploads/avatars/*
+!uploads/avatars/.gitkeep
+
+# Logs & OS clutter
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
